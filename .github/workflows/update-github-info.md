@@ -34,3 +34,4 @@ Update `site/content/github-info.md` with relevant official GitHub updates. Keep
 If there is a meaningful update, create a pull request for Mona to review using safe-outputs. If there is no meaningful update, do not create a pull request.
 
 Always use Mona's notes from notes/mona-notes.md, the GitHub Blog at https://github.blog/, and the GitHub Changelog at https://github.blog/changelog/ when deciding what to update in site/content/github-info.md.
+Check https://github.blog/latest/ for the latest GitHub Blog posts.
